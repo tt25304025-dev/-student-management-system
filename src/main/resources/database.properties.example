@@ -1,0 +1,7 @@
+# Copy this file to database.properties and update for your local Oracle setup.
+# database.properties is gitignored and should not be committed.
+
+db.url=jdbc:oracle:thin:@localhost:1521:ORCL
+db.username=student_admin
+db.password=your_password
+db.driver=oracle.jdbc.OracleDriver
